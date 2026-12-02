@@ -1,5 +1,8 @@
 - name: Martin Leicht
   start-year: 1956
+  end-year: 1960
+- name: Robert Richards
+  start-year: 1961
   end-year: 1962
 - name: Herbert Hertz
   start-year: 1963
@@ -10,7 +13,7 @@
 - name: Raymond Palzer
   start-year: 1967
   end-year: 1971
-- name: Dan Capondanno
+- name: Dan Capodanno
   start-year: 1972
   end-year: 1972
 - name: Kirk Thieroff

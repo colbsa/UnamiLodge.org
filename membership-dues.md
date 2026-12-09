@@ -28,3 +28,7 @@ Need an Arrow ID or a portal invitation? Follow the [OA Member Portal setup inst
 ## Alternate payment option
 
 If you can’t pay through the OA Member Portal or the OA App, [contact the lodge](/contact/) for the 2027 Black Pug payment link. This includes paying for a family member or for an OA member under 13 who can’t set up a portal account.
+
+## Questions / Need Help?
+
+Contact [membership@unamilodge.org](mailto:membership@unamilodge.org).

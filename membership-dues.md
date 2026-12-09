@@ -8,12 +8,21 @@ Pay your lodge dues each year to stay active in Unami Lodge, One. Your dues supp
 
 ## Pay your 2027 dues
 
-The OA Member Portal is the preferred way to pay. Sign in with your Arrow ID.
+Pay your dues in the OA Member Portal or the OA App. Use your Arrow ID to sign in to either.
 
-[Pay 2027 dues in the OA Member Portal](https://members.oa-scouting.org/membership-dues/pay){: .btn .btn-primary .my-2}
+### OA Member Portal
+
+[Pay dues online](https://members.oa-scouting.org/membership-dues/pay){: .btn .btn-primary .my-2}
+
+### OA App
+
+If you need the app, download it for your device. Then follow the [steps to pay dues in the OA App](https://www.lenape8.org/wp-content/uploads/2025/10/Lenape-8-LodgeMaster-Guide-for-Members-Version-2.pdf#page=2).
+
+[Download on the App Store](https://apps.apple.com/us/app/order-of-the-arrow-members/id6748922907){: .btn .btn-primary .my-2}
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.orderofthearrow.members){: .btn .btn-primary .my-2}
 
 Need an Arrow ID or a portal invitation? Follow the [OA Member Portal setup instructions](/portal/).
 
 ## Alternate payment option
 
-If you can’t pay through the OA Member Portal, you can [pay your 2027 dues through Black Pug](https://scoutingevent.com/525-124690).
+If you can’t pay through the OA Member Portal or the OA App, you can [pay your 2027 dues through Black Pug](https://scoutingevent.com/525-124690).

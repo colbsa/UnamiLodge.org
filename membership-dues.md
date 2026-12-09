@@ -10,9 +10,15 @@ Pay your lodge dues each year to stay active in Unami Lodge, One. Your dues supp
 
 Pay your dues in the OA Member Portal or the OA App. Use your Arrow ID to sign in to either.
 
+<div class="row" markdown="1">
+<div class="col-md-6" markdown="1">
+
 ### OA Member Portal
 
 [Pay dues online](https://members.oa-scouting.org/membership-dues/pay){: .btn .btn-primary .my-2}
+
+</div>
+<div class="col-md-6 dues-app-column" markdown="1">
 
 ### OA App
 
@@ -20,8 +26,11 @@ Pay your dues in the OA Member Portal or the OA App. Use your Arrow ID to sign i
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.orderofthearrow.members){: .btn .btn-primary .my-2}
 
 1. Open the OA App and sign in with your Arrow ID.
-2. If your dues are unpaid, tap **Pay My Dues** when prompted.
+2. Tap **Pay My Dues** when prompted. If the prompt doesn’t appear, open the app menu, select **Dues**, then tap **Pay 2027 Dues**.
 3. Confirm your membership information and follow the checkout prompts to submit payment.
+
+</div>
+</div>
 
 Need an Arrow ID or a portal invitation? Follow the [OA Member Portal setup instructions](/portal/).
 

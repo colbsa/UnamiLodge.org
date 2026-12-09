@@ -25,4 +25,4 @@ Need an Arrow ID or a portal invitation? Follow the [OA Member Portal setup inst
 
 ## Alternate payment option
 
-If you can’t pay through the OA Member Portal or the OA App, you can [pay your 2027 dues through Black Pug](https://scoutingevent.com/525-124690).
+If you can’t pay through the OA Member Portal or the OA App, [pay 2027 dues through Black Pug](https://scoutingevent.com/525-124690). This includes paying for a family member or for an OA member under 13 who can’t set up a portal account.

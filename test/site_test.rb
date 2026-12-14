@@ -67,6 +67,14 @@ class SiteTest < Minitest::Test
     assert SITE.join("reports/index.html").file?, "nav links to /reports but the page is missing"
   end
 
+  # Catch a missing publications link or a permalink that leaves it pointing to a 404.
+  def test_history_links_to_publications_page
+    html = SITE.join("history/index.html").read
+
+    assert html.include?('href="/history/publications/"'), "Lodge History is missing the publications link"
+    assert_file SITE.join("history/publications/index.html")
+  end
+
   def test_reports_page_lists_minutes
     html = SITE.join("reports/index.html").read
     minutes = YAML.safe_load_file(ROOT.join("_data/reports.yml")).fetch("minutes") || []

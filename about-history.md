@@ -32,6 +32,10 @@ As the first lodge, Unami has a long and storied past that we love to share. Tak
 <h3 class="mt-4">General History</h3>
 <table class="table">
   <tr>
+    <td class="align-middle"><h5 class="my-0">History Committee Publications</h5></td>
+    <td class="align-middle text-md-right"><a class="btn btn-primary" href="/history/publications/">Browse Publications</a></td>
+  </tr>
+  <tr>
     <td class="align-middle"><h5 class="my-0">Unami Lodge Historical Narrative</h5></td>
     <td class="align-middle text-md-right"><a class="btn btn-primary" href="/history/unami">Read More</a></td>
   </tr>

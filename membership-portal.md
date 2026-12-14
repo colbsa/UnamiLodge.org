@@ -28,6 +28,8 @@ If you do not yet have access to the OA Member Portal, Unami Lodge now provides 
 
 ## Step 2. Submit the Member Portal Access Request Form
 
+Your Scouting Member ID is the membership number assigned by Scouting America. You can find it on your Scouting America membership card or under **My Profile** in [my.Scouting](https://my.scouting.org/tools/my-profile). If you still need help finding it, contact the [Cradle of Liberty Council](https://scoutingphilly.org/).
+
 <ol>
   <li>Go to <a href="https://workflow.unamilodge.org/form/portal-invite-request">Member Portal Invite Request</a></li>
   <li>Enter your Scouting Member ID and Date of Birth</li>
@@ -61,4 +63,4 @@ After receiving your invitation email:
 Once linked, you can access the portal anytime at: <a href="https://id.oa-scouting.org/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Doa.lm.portal%26redirect_uri%3Dhttps%253A%252F%252Fportal.oa-scouting.org%252Fsignin-oidc%26response_type%3Dcode%2520id_token%26scope%3Dopenid%2520name%2520first_last_name%26response_mode%3Dform_post%26nonce%3D639033204864949524.YWMzM2RiMjMtNDc2Mi00MTI4LThmMWMtNjU5MzI2ZGYwZGVmZDAzM2Y4NjMtNjU3MC00ODViLTlhODktMzkxMDY4YzkzMzMw%26state%3DCfDJ8AtlZ6Ldn9FKncpXd40zNpgzP2O7YgmBOBDVG0qb23TemDGdP3EzRP8tjFKEZxsSAs2MVtUAZ7hdO4XWxauxc3_Qn5r30dbAYkYSZG0TxVwcnhv8TplvRqMsOxaJhpMgc5mXorcPd8kcPScWEWAOFrilHJoWJxrdwuzW9jZwjnTsteLk1WnROfilG8q9by7oZPen_ywxgyUH9wyG-a3URRIOrHfDD7gLbfPp8xOD8ZxZq7ztWkzX26MOR3NUEyF7T9BUHEncQkzd_uTZE79rY62ir2MD7V0RBWuuXnyGEs9Q8a_xOAV1DtBnyJeqOG5zBQ%26x-client-SKU%3DID_NET8_0%26x-client-ver%3D8.2.1.0">portal.oa-scouting.org</a>
 
 ### Questions / Need Help?
-Contact membership@unamilodge.org
+Contact [membership@unamilodge.org](mailto:membership@unamilodge.org)

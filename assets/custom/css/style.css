@@ -430,3 +430,9 @@ ul.footer-links li:hover * {
   display: -webkit-box;
   -webkit-box-orient: vertical;
 }
+
+@media (min-width: 768px) {
+  .dues-app-column {
+    border-left: 1px solid #dee2e6;
+  }
+}

@@ -135,6 +135,26 @@ iframe {
 .text-primary{
   color: var(--site-primary) !important;
 }
+/* History Committee publications */
+.history-publication {
+  border: 1px solid #ced4da;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+.history-publication h3 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+.history-publication p {
+  margin: 0.5rem 0 0;
+}
+.history-publication .history-publication-author {
+  color: #b5122b;
+}
+.history-publication a {
+  text-decoration: underline;
+}
+
 /*alerts*/
 .alert-page {
   border-radius: 0;

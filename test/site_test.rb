@@ -75,6 +75,19 @@ class SiteTest < Minitest::Test
     assert_file SITE.join("history/publications/index.html")
   end
 
+  # Catch literal Markdown when a publication article stops rendering its contents.
+  def test_publication_entries_render_markdown
+    html = SITE.join("history/publications/index.html").read
+    entries = html.scan(%r{<article class="history-publication">(.*?)</article>}m).flatten
+
+    refute_empty entries, "publication catalog has no entries"
+    entries.each do |entry|
+      assert_match(/<h3\b/, entry, "publication title did not render as a heading")
+      assert_match(/<p class="history-publication-author">\s*<strong>Author: /, entry)
+    end
+    assert_match(%r{<strong>Link:</strong>\s*<a href="}, entries.join("\n"), "ordering link did not render")
+  end
+
   def test_reports_page_lists_minutes
     html = SITE.join("reports/index.html").read
     minutes = YAML.safe_load_file(ROOT.join("_data/reports.yml")).fetch("minutes") || []
